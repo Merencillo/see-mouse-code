@@ -39,7 +39,7 @@ const SPOTS = [
     name: 'Ocean Beach',
     stationKey: 'oceanbeach',
     water: 'ocean',
-    tip: 'Outer coast, so Dungeness counts in season. Cast snares from the sand on a big minus tide — and keep your back to the water: sneaker waves and rips here are no joke.',
+    tip: 'Outer coast, so Dungeness counts in season. Cast snares from the sand on a big minus tide. Never turn your back to the water: sneaker waves and rip currents hit this beach without warning. Stay above the wet sand line, skip it when the surf is big, and don\'t go alone.',
   },
   {
     name: 'Oyster Point Pier',
